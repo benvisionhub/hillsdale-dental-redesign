@@ -1,0 +1,125 @@
+/* Hillsdale Dental Care — Design Tokens
+ * Heritage warmth + modern confidence
+ * 4pt base spacing · warm sage + cream palette
+ */
+
+:root {
+  /* ---------- Color ---------- */
+  --color-sage-900: #2F4A3A;
+  --color-sage-700: #4A6B54;
+  --color-sage-500: #7A9781;
+  --color-sage-200: #C9D7CC;
+  --color-sage-100: #E4ECDF;
+
+  --color-cream: #F6F1E7;
+  --color-cream-light: #FBF8F1;
+
+  --color-terracotta: #C77D5A;
+  --color-gold: #B8864A;
+
+  --color-ink: #2A2722;
+  --color-ink-soft: #5B5447;
+  --color-line: #E8E1D1;
+  --color-white: #FFFFFF;
+
+  /* Semantic aliases */
+  --color-background: var(--color-cream-light);
+  --color-foreground: var(--color-ink);
+  --color-primary: var(--color-sage-700);
+  --color-primary-hover: var(--color-sage-900);
+  --color-accent: var(--color-terracotta);
+  --color-muted: var(--color-ink-soft);
+  --color-surface: var(--color-white);
+
+  /* Gradients */
+  --gradient-hero: linear-gradient(135deg, #E4ECDF 0%, #F6F1E7 100%);
+  --gradient-cta: linear-gradient(135deg, #4A6B54 0%, #2F4A3A 100%);
+  --gradient-avatar: linear-gradient(135deg, #C9D7CC 0%, #F6F1E7 50%, #C77D5A33 100%);
+  --gradient-about: linear-gradient(135deg, #7A9781 0%, #C9D7CC 40%, #F6F1E7 100%);
+
+  /* ---------- Typography ---------- */
+  --font-display: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-body: var(--font-lato), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --text-display: clamp(2.5rem, 6vw, 4rem);
+  --text-h1: clamp(2rem, 4vw, 3rem);
+  --text-h2: clamp(1.5rem, 3vw, 2.25rem);
+  --text-h3: clamp(1.25rem, 2vw, 1.5rem);
+  --text-body-lg: clamp(1.125rem, 1.5vw, 1.25rem);
+  --text-body: 1rem;
+  --text-sm: 0.875rem;
+  --text-xs: 0.75rem;
+
+  --leading-tight: 1.1;
+  --leading-snug: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+
+  --tracking-tight: -0.01em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.04em;
+  --tracking-widest: 0.12em;
+
+  /* ---------- Spacing (4pt base) ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  /* Containers */
+  --container-sm: 640px;
+  --container-md: 768px;
+  --container-lg: 1024px;
+  --container-xl: 1200px;
+
+  --page-gutter: 20px;
+
+  /* ---------- Radii ---------- */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+
+  /* ---------- Shadows ---------- */
+  --shadow-xs: 0 1px 2px rgba(42, 39, 34, 0.04);
+  --shadow-sm: 0 4px 12px rgba(42, 39, 34, 0.06);
+  --shadow-md: 0 12px 32px rgba(42, 39, 34, 0.08);
+  --shadow-lg: 0 24px 48px rgba(47, 74, 58, 0.12);
+  --shadow-focus: 0 0 0 3px rgba(74, 107, 84, 0.25);
+
+  /* ---------- Motion ---------- */
+  --ease-out: cubic-bezier(0.2, 0, 0.2, 1);
+  --duration-fast: 150ms;
+  --duration-base: 200ms;
+  --duration-slow: 240ms;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --page-gutter: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --page-gutter: 48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-slow: 0ms;
+  }
+}
